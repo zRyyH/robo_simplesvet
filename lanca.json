@@ -1,0 +1,230 @@
+{
+    "links": {
+        "self": "\/app\/v3\/financeiro\/lancamentos-categoria?_paginacao=false\u0026categoria.tipoInterno%5B%5D=TAN\u0026categoria.tipoInterno%5B%5D=TOC\u0026lancamento.conciliacaoCartaoLancamento.conciliacao.id=10015606"
+    },
+    "meta": {
+        "totalItems": 11
+    },
+    "data": [
+        {
+            "id": "\/app\/v3\/financeiro\/lancamentos-categoria\/428045568",
+            "type": "LancamentoCategoria",
+            "attributes": {
+                "id": 428045568,
+                "valor": 2.95,
+                "natureza": "D",
+                "categoria": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/categorias\/3459735",
+                        "type": "Categoria",
+                        "attributes": {
+                            "id": 3459735,
+                            "tipoInterno": "TOC"
+                        }
+                    }
+                },
+                "lancamentoId": 358833573
+            }
+        },
+        {
+            "id": "\/app\/v3\/financeiro\/lancamentos-categoria\/428207674",
+            "type": "LancamentoCategoria",
+            "attributes": {
+                "id": 428207674,
+                "valor": 2.84,
+                "natureza": "D",
+                "categoria": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/categorias\/3459735",
+                        "type": "Categoria",
+                        "attributes": {
+                            "id": 3459735,
+                            "tipoInterno": "TOC"
+                        }
+                    }
+                },
+                "lancamentoId": 358965525
+            }
+        },
+        {
+            "id": "\/app\/v3\/financeiro\/lancamentos-categoria\/428227380",
+            "type": "LancamentoCategoria",
+            "attributes": {
+                "id": 428227380,
+                "valor": 4.24,
+                "natureza": "D",
+                "categoria": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/categorias\/3459735",
+                        "type": "Categoria",
+                        "attributes": {
+                            "id": 3459735,
+                            "tipoInterno": "TOC"
+                        }
+                    }
+                },
+                "lancamentoId": 358980937
+            }
+        },
+        {
+            "id": "\/app\/v3\/financeiro\/lancamentos-categoria\/436158585",
+            "type": "LancamentoCategoria",
+            "attributes": {
+                "id": 436158585,
+                "valor": 4.26,
+                "natureza": "D",
+                "categoria": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/categorias\/3459735",
+                        "type": "Categoria",
+                        "attributes": {
+                            "id": 3459735,
+                            "tipoInterno": "TOC"
+                        }
+                    }
+                },
+                "lancamentoId": 365513698
+            }
+        },
+        {
+            "id": "\/app\/v3\/financeiro\/lancamentos-categoria\/436987593",
+            "type": "LancamentoCategoria",
+            "attributes": {
+                "id": 436987593,
+                "valor": 7.67,
+                "natureza": "D",
+                "categoria": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/categorias\/3459735",
+                        "type": "Categoria",
+                        "attributes": {
+                            "id": 3459735,
+                            "tipoInterno": "TOC"
+                        }
+                    }
+                },
+                "lancamentoId": 366206463
+            }
+        },
+        {
+            "id": "\/app\/v3\/financeiro\/lancamentos-categoria\/445327238",
+            "type": "LancamentoCategoria",
+            "attributes": {
+                "id": 445327238,
+                "valor": 4.05,
+                "natureza": "D",
+                "categoria": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/categorias\/3459735",
+                        "type": "Categoria",
+                        "attributes": {
+                            "id": 3459735,
+                            "tipoInterno": "TOC"
+                        }
+                    }
+                },
+                "lancamentoId": 373109385
+            }
+        },
+        {
+            "id": "\/app\/v3\/financeiro\/lancamentos-categoria\/445380247",
+            "type": "LancamentoCategoria",
+            "attributes": {
+                "id": 445380247,
+                "valor": 2.08,
+                "natureza": "D",
+                "categoria": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/categorias\/3459735",
+                        "type": "Categoria",
+                        "attributes": {
+                            "id": 3459735,
+                            "tipoInterno": "TOC"
+                        }
+                    }
+                },
+                "lancamentoId": 373153970
+            }
+        },
+        {
+            "id": "\/app\/v3\/financeiro\/lancamentos-categoria\/445654816",
+            "type": "LancamentoCategoria",
+            "attributes": {
+                "id": 445654816,
+                "valor": 4.11,
+                "natureza": "D",
+                "categoria": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/categorias\/3459735",
+                        "type": "Categoria",
+                        "attributes": {
+                            "id": 3459735,
+                            "tipoInterno": "TOC"
+                        }
+                    }
+                },
+                "lancamentoId": 373384133
+            }
+        },
+        {
+            "id": "\/app\/v3\/financeiro\/lancamentos-categoria\/445712276",
+            "type": "LancamentoCategoria",
+            "attributes": {
+                "id": 445712276,
+                "valor": 1.39,
+                "natureza": "D",
+                "categoria": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/categorias\/3459735",
+                        "type": "Categoria",
+                        "attributes": {
+                            "id": 3459735,
+                            "tipoInterno": "TOC"
+                        }
+                    }
+                },
+                "lancamentoId": 373432483
+            }
+        },
+        {
+            "id": "\/app\/v3\/financeiro\/lancamentos-categoria\/445831440",
+            "type": "LancamentoCategoria",
+            "attributes": {
+                "id": 445831440,
+                "valor": 3.51,
+                "natureza": "D",
+                "categoria": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/categorias\/3459735",
+                        "type": "Categoria",
+                        "attributes": {
+                            "id": 3459735,
+                            "tipoInterno": "TOC"
+                        }
+                    }
+                },
+                "lancamentoId": 373530274
+            }
+        },
+        {
+            "id": "\/app\/v3\/financeiro\/lancamentos-categoria\/445972305",
+            "type": "LancamentoCategoria",
+            "attributes": {
+                "id": 445972305,
+                "valor": 1.72,
+                "natureza": "D",
+                "categoria": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/categorias\/3459735",
+                        "type": "Categoria",
+                        "attributes": {
+                            "id": 3459735,
+                            "tipoInterno": "TOC"
+                        }
+                    }
+                },
+                "lancamentoId": 373647357
+            }
+        }
+    ]
+}

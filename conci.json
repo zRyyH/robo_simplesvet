@@ -1,0 +1,2514 @@
+{
+    "links": {
+        "self": "\/app\/v3\/financeiro\/conciliacao-cartao-lancamentos?_ordenarPor%5Bbaixa.incluidoEm%5D=asc\u0026_ordenarPor%5BbaixaMultipla.incluidoEm%5D=asc\u0026_paginacao=false\u0026conciliacao.id=11097070"
+    },
+    "meta": {
+        "totalItems": 1
+    },
+    "data": [
+        {
+            "id": "\/app\/v3\/financeiro\/conciliacao-cartao-lancamentos\/55717188",
+            "type": "ConciliacaoCartaoLancamento",
+            "attributes": {
+                "id": 55717188,
+                "conciliacao": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/conciliacao-cartoes\/11097070",
+                        "type": "ConciliacaoCartao",
+                        "attributes": {
+                            "id": 11097070,
+                            "tipo": {
+                                "chave": "DEB",
+                                "descricao": "Débito"
+                            },
+                            "status": {
+                                "chave": "NAO",
+                                "descricao": "Não conciliado"
+                            },
+                            "bandeira": {
+                                "data": {
+                                    "id": "\/app\/v3\/bandeiras\/2",
+                                    "type": "Bandeira",
+                                    "attributes": {
+                                        "id": 2,
+                                        "nome": "Visa",
+                                        "chave": "VISA",
+                                        "tipo": "CRE,DEB"
+                                    }
+                                }
+                            },
+                            "integrador": {
+                                "data": {
+                                    "id": "\/app\/v3\/financeiro\/integradores\/1",
+                                    "type": "Integrador",
+                                    "attributes": {
+                                        "id": 1,
+                                        "nome": "Stone",
+                                        "chave": "STONE",
+                                        "antecipacao": "LIQ"
+                                    }
+                                }
+                            },
+                            "transferencia": {
+                                "origem": {
+                                    "id": 380681190,
+                                    "conta": {
+                                        "data": {
+                                            "id": "\/app\/v3\/financeiro\/contas\/760656",
+                                            "type": "Conta",
+                                            "attributes": {
+                                                "id": 760656,
+                                                "nome": "Stone Visa Débito",
+                                                "tipo": "F",
+                                                "status": "A",
+                                                "sigla": null,
+                                                "tipoInterno": "FRE",
+                                                "dadosBancarios": {
+                                                    "agenciaNumero": null,
+                                                    "agenciaDv": null,
+                                                    "contaNumero": null,
+                                                    "contaDv": null
+                                                },
+                                                "incluidoEm": "2025-06-09T08:57:09-03:00"
+                                            }
+                                        }
+                                    }
+                                },
+                                "destino": {
+                                    "id": 380681191,
+                                    "conta": {
+                                        "data": {
+                                            "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                            "type": "Conta",
+                                            "attributes": {
+                                                "id": 587506,
+                                                "nome": "Sicoob",
+                                                "tipo": "C",
+                                                "status": "A",
+                                                "sigla": null,
+                                                "tipoInterno": null,
+                                                "dadosBancarios": {
+                                                    "agenciaNumero": null,
+                                                    "agenciaDv": null,
+                                                    "contaNumero": null,
+                                                    "contaDv": null
+                                                },
+                                                "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "valor": 118.93,
+                            "taxaBandeira": {
+                                "porcentagem": "0.90",
+                                "valor": 1.07
+                            },
+                            "taxaAntecipacao": {
+                                "porcentagem": "0.00",
+                                "valor": 0
+                            },
+                            "taxaAluguel": null,
+                            "arredondamento": null,
+                            "observacao": null,
+                            "descricao": "Depósito Stone Visa Débito para Sicoob",
+                            "data": "2025-09-30",
+                            "incluidoEm": "2025-09-29T08:50:09-03:00",
+                            "bandeiraTipoId": 257608
+                        }
+                    }
+                },
+                "lancamento": {
+                    "data": {
+                        "id": "\/app\/v3\/lancamentos\/380681189",
+                        "type": "Lancamento",
+                        "attributes": {
+                            "id": 380681189,
+                            "conta": {
+                                "data": {
+                                    "id": "\/app\/v3\/financeiro\/contas\/760656",
+                                    "type": "Conta",
+                                    "attributes": {
+                                        "id": 760656,
+                                        "nome": "Stone Visa Débito",
+                                        "tipo": "F",
+                                        "status": "A",
+                                        "sigla": null,
+                                        "tipoInterno": "FRE",
+                                        "dadosBancarios": {
+                                            "agenciaNumero": null,
+                                            "agenciaDv": null,
+                                            "contaNumero": null,
+                                            "contaDv": null
+                                        },
+                                        "incluidoEm": "2025-06-09T08:57:09-03:00"
+                                    }
+                                }
+                            },
+                            "venceEm": "2025-09-30T00:00:00-03:00",
+                            "incluidoEm": "2025-09-29T08:50:09-03:00",
+                            "valor": 118.93,
+                            "parcela": null,
+                            "pagoEm": "2025-09-30T00:00:00-03:00",
+                            "bandeiraTipo": {
+                                "data": {
+                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257608",
+                                    "type": "BandeiraTipo",
+                                    "attributes": {
+                                        "id": 257608,
+                                        "tipo": "DEB",
+                                        "nome": "Stone Visa Débito",
+                                        "bandeira": {
+                                            "data": {
+                                                "id": "\/app\/v3\/bandeiras\/2",
+                                                "type": "Bandeira",
+                                                "attributes": {
+                                                    "id": 2,
+                                                    "nome": "Visa",
+                                                    "chave": "VISA",
+                                                    "tipo": "CRE,DEB"
+                                                }
+                                            }
+                                        },
+                                        "parcelamentos": [
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771402",
+                                                    "type": "FormaRecebimentoParcelamento",
+                                                    "attributes": {
+                                                        "id": 771402,
+                                                        "nome": "À Vista",
+                                                        "taxa": 0.89,
+                                                        "parcelas": 1,
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "descricao": null,
+                                                        "primeiraParcelaVenceEm": 1,
+                                                        "intervaloParcelas": 0
+                                                    }
+                                                }
+                                            }
+                                        ],
+                                        "situacao": {
+                                            "chave": "ATI",
+                                            "descricao": "Ativo"
+                                        },
+                                        "formaRecebimento": {
+                                            "id": 157661,
+                                            "taxaAntecipacao": null,
+                                            "calculoAntecipacao": "LIQ"
+                                        },
+                                        "contaDestino": {
+                                            "data": {
+                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                "type": "Conta",
+                                                "attributes": {
+                                                    "id": 587506,
+                                                    "nome": "Sicoob",
+                                                    "tipo": "C",
+                                                    "status": "A",
+                                                    "sigla": null,
+                                                    "tipoInterno": null,
+                                                    "dadosBancarios": {
+                                                        "agenciaNumero": null,
+                                                        "agenciaDv": null,
+                                                        "contaNumero": null,
+                                                        "contaDv": null
+                                                    },
+                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "formaRecebimento": {
+                                "data": {
+                                    "id": "\/app\/v3\/financeiro\/formas-recebimento\/157661",
+                                    "type": "FormaRecebimento",
+                                    "attributes": {
+                                        "id": 157661,
+                                        "nome": "Maquininha Stone",
+                                        "baixaAutomatica": "S",
+                                        "tipos": [
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257606",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257606,
+                                                        "tipo": "DEB",
+                                                        "nome": "Stone Master Card Débito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/1",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 1,
+                                                                    "nome": "Master Card",
+                                                                    "chave": "MASTER",
+                                                                    "tipo": "CRE,DEB"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771395",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771395,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 0.89,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 1,
+                                                                        "intervaloParcelas": 0
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257607",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257607,
+                                                        "tipo": "CRE",
+                                                        "nome": "Stone Master Card Crédito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/1",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 1,
+                                                                    "nome": "Master Card",
+                                                                    "chave": "MASTER",
+                                                                    "tipo": "CRE,DEB"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771396",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771396,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 1.81,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771397",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771397,
+                                                                        "nome": "Parcelado 2x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 2,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771398",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771398,
+                                                                        "nome": "Parcelado 3x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 3,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771399",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771399,
+                                                                        "nome": "Parcelado 4x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 4,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771400",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771400,
+                                                                        "nome": "Parcelado 5x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 5,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771401",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771401,
+                                                                        "nome": "Parcelado 6x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 6,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/798919",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 798919,
+                                                                        "nome": "Parcelado 7x",
+                                                                        "taxa": 2.39,
+                                                                        "parcelas": 7,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/798920",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 798920,
+                                                                        "nome": "Parcelado 8x",
+                                                                        "taxa": 2.39,
+                                                                        "parcelas": 8,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257608",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257608,
+                                                        "tipo": "DEB",
+                                                        "nome": "Stone Visa Débito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/2",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 2,
+                                                                    "nome": "Visa",
+                                                                    "chave": "VISA",
+                                                                    "tipo": "CRE,DEB"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771402",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771402,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 0.89,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 1,
+                                                                        "intervaloParcelas": 0
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257609",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257609,
+                                                        "tipo": "CRE",
+                                                        "nome": "Stone Visa Crédito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/2",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 2,
+                                                                    "nome": "Visa",
+                                                                    "chave": "VISA",
+                                                                    "tipo": "CRE,DEB"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771403",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771403,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 1.81,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771404",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771404,
+                                                                        "nome": "Parcelado 2x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 2,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771405",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771405,
+                                                                        "nome": "Parcelado 3x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 3,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771406",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771406,
+                                                                        "nome": "Parcelado 4x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 4,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771407",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771407,
+                                                                        "nome": "Parcelado 5x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 5,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771408",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771408,
+                                                                        "nome": "Parcelado 6x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 6,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257610",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257610,
+                                                        "tipo": "DEB",
+                                                        "nome": "Stone Elo Débito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/3",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 3,
+                                                                    "nome": "Elo",
+                                                                    "chave": "ELO",
+                                                                    "tipo": "CRE,DEB,OUT"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771409",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771409,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 1.77,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 1,
+                                                                        "intervaloParcelas": 0
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257611",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257611,
+                                                        "tipo": "CRE",
+                                                        "nome": "Stone Elo Crédito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/3",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 3,
+                                                                    "nome": "Elo",
+                                                                    "chave": "ELO",
+                                                                    "tipo": "CRE,DEB,OUT"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771410",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771410,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 2.94,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771411",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771411,
+                                                                        "nome": "Parcelado 2x",
+                                                                        "taxa": 3.24,
+                                                                        "parcelas": 2,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771412",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771412,
+                                                                        "nome": "Parcelado 3x",
+                                                                        "taxa": 3.24,
+                                                                        "parcelas": 3,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771413",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771413,
+                                                                        "nome": "Parcelado 4x",
+                                                                        "taxa": 3.24,
+                                                                        "parcelas": 4,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771414",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771414,
+                                                                        "nome": "Parcelado 5x",
+                                                                        "taxa": 3.24,
+                                                                        "parcelas": 5,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771415",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771415,
+                                                                        "nome": "Parcelado 6x",
+                                                                        "taxa": 3.24,
+                                                                        "parcelas": 6,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257612",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257612,
+                                                        "tipo": "PIX",
+                                                        "nome": "Stone Pix",
+                                                        "bandeira": null,
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771416",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771416,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 0.3,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 0,
+                                                                        "intervaloParcelas": 0
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/275443",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 275443,
+                                                        "tipo": "CRE",
+                                                        "nome": "Stone American Express Crédito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/4",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 4,
+                                                                    "nome": "American Express",
+                                                                    "chave": "AMERICANEXPRESS",
+                                                                    "tipo": "CRE"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/817303",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 817303,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 2.95,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/817304",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 817304,
+                                                                        "nome": "Parcelado 2x",
+                                                                        "taxa": 3.08,
+                                                                        "parcelas": 2,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/817305",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 817305,
+                                                                        "nome": "Parcelado 3x",
+                                                                        "taxa": 3.08,
+                                                                        "parcelas": 3,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/817306",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 817306,
+                                                                        "nome": "Parcelado 4x",
+                                                                        "taxa": 3.08,
+                                                                        "parcelas": 4,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/817307",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 817307,
+                                                                        "nome": "Parcelado 5x",
+                                                                        "taxa": 3.08,
+                                                                        "parcelas": 5,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/817308",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 817308,
+                                                                        "nome": "Parcelado 6x",
+                                                                        "taxa": 3.08,
+                                                                        "parcelas": 6,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        ],
+                                        "tipo": {
+                                            "chave": "MAQ",
+                                            "descricao": "Máquina"
+                                        },
+                                        "situacao": {
+                                            "chave": "ATI",
+                                            "descricao": "Ativo"
+                                        },
+                                        "incluidoEm": "2025-05-30T13:55:13-03:00",
+                                        "alteradoEm": "2025-05-30T13:55:13-03:00",
+                                        "permiteTroco": null,
+                                        "antecipacaoAutomatica": {
+                                            "chave": "N",
+                                            "descricao": "Não"
+                                        },
+                                        "antecipacaoAutomaticaCreditoAvista": null,
+                                        "prazoRecebimentoDebito": 1,
+                                        "prazoRecebimentoCreditoAvista": null,
+                                        "prazoAntecipacao": null,
+                                        "tipoAntecipacao": null,
+                                        "calculoAntecipacao": "LIQ",
+                                        "taxaAntecipacao": null,
+                                        "integradorNome": "Stone",
+                                        "aceitaPix": {
+                                            "chave": "S",
+                                            "descricao": "Sim"
+                                        },
+                                        "CNPJCredenciadora": null,
+                                        "conta": {
+                                            "data": {
+                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                "type": "Conta",
+                                                "attributes": {
+                                                    "id": 587506,
+                                                    "nome": "Sicoob",
+                                                    "tipo": "C",
+                                                    "status": "A",
+                                                    "sigla": null,
+                                                    "tipoInterno": null,
+                                                    "dadosBancarios": {
+                                                        "agenciaNumero": null,
+                                                        "agenciaDv": null,
+                                                        "contaNumero": null,
+                                                        "contaDv": null
+                                                    },
+                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                }
+                                            }
+                                        },
+                                        "integrador": {
+                                            "data": {
+                                                "id": "\/app\/v3\/financeiro\/integradores\/1",
+                                                "type": "Integrador",
+                                                "attributes": {
+                                                    "id": 1,
+                                                    "nome": "Stone",
+                                                    "chave": "STONE",
+                                                    "antecipacao": "LIQ"
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "formaPagamento": null
+                        }
+                    }
+                },
+                "baixa": {
+                    "data": {
+                        "id": "\/app\/v3\/financeiro\/baixas\/145065757",
+                        "type": "Baixa",
+                        "attributes": {
+                            "id": 145065757,
+                            "baixadaEm": "2025-09-29T08:50:59-03:00",
+                            "venda": {
+                                "id": 155693228,
+                                "chave": "12138",
+                                "status": {
+                                    "chave": "B",
+                                    "descricao": "Baixado"
+                                },
+                                "incluidoEm": "2025-09-29T08:10:08-03:00",
+                                "animal": [],
+                                "cliente": {
+                                    "id": 40523178,
+                                    "nome": "Halandra Marioti"
+                                }
+                            },
+                            "caixa": {
+                                "id": 13544816,
+                                "chave": 1132,
+                                "usuario": "Sarah dos Santos Moreira"
+                            },
+                            "nsu": "37253883233697",
+                            "valor": 120,
+                            "valorLiquido": 0,
+                            "taxaBandeira": 0.89,
+                            "taxaAntecipacao": null,
+                            "numeroParcelas": 1,
+                            "bandeiraTipo": {
+                                "data": {
+                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257608",
+                                    "type": "BandeiraTipo",
+                                    "attributes": {
+                                        "id": 257608,
+                                        "tipo": "DEB",
+                                        "nome": "Stone Visa Débito",
+                                        "bandeira": {
+                                            "data": {
+                                                "id": "\/app\/v3\/bandeiras\/2",
+                                                "type": "Bandeira",
+                                                "attributes": {
+                                                    "id": 2,
+                                                    "nome": "Visa",
+                                                    "chave": "VISA",
+                                                    "tipo": "CRE,DEB"
+                                                }
+                                            }
+                                        },
+                                        "parcelamentos": [
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771402",
+                                                    "type": "FormaRecebimentoParcelamento",
+                                                    "attributes": {
+                                                        "id": 771402,
+                                                        "nome": "À Vista",
+                                                        "taxa": 0.89,
+                                                        "parcelas": 1,
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "descricao": null,
+                                                        "primeiraParcelaVenceEm": 1,
+                                                        "intervaloParcelas": 0
+                                                    }
+                                                }
+                                            }
+                                        ],
+                                        "situacao": {
+                                            "chave": "ATI",
+                                            "descricao": "Ativo"
+                                        },
+                                        "formaRecebimento": {
+                                            "id": 157661,
+                                            "taxaAntecipacao": null,
+                                            "calculoAntecipacao": "LIQ"
+                                        },
+                                        "contaDestino": {
+                                            "data": {
+                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                "type": "Conta",
+                                                "attributes": {
+                                                    "id": 587506,
+                                                    "nome": "Sicoob",
+                                                    "tipo": "C",
+                                                    "status": "A",
+                                                    "sigla": null,
+                                                    "tipoInterno": null,
+                                                    "dadosBancarios": {
+                                                        "agenciaNumero": null,
+                                                        "agenciaDv": null,
+                                                        "contaNumero": null,
+                                                        "contaDv": null
+                                                    },
+                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "formaRecebimento": {
+                                "data": {
+                                    "id": "\/app\/v3\/financeiro\/formas-recebimento\/157661",
+                                    "type": "FormaRecebimento",
+                                    "attributes": {
+                                        "id": 157661,
+                                        "nome": "Maquininha Stone",
+                                        "baixaAutomatica": "S",
+                                        "tipos": [
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257606",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257606,
+                                                        "tipo": "DEB",
+                                                        "nome": "Stone Master Card Débito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/1",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 1,
+                                                                    "nome": "Master Card",
+                                                                    "chave": "MASTER",
+                                                                    "tipo": "CRE,DEB"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771395",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771395,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 0.89,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 1,
+                                                                        "intervaloParcelas": 0
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257607",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257607,
+                                                        "tipo": "CRE",
+                                                        "nome": "Stone Master Card Crédito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/1",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 1,
+                                                                    "nome": "Master Card",
+                                                                    "chave": "MASTER",
+                                                                    "tipo": "CRE,DEB"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771396",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771396,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 1.81,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771397",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771397,
+                                                                        "nome": "Parcelado 2x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 2,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771398",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771398,
+                                                                        "nome": "Parcelado 3x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 3,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771399",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771399,
+                                                                        "nome": "Parcelado 4x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 4,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771400",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771400,
+                                                                        "nome": "Parcelado 5x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 5,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771401",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771401,
+                                                                        "nome": "Parcelado 6x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 6,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/798919",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 798919,
+                                                                        "nome": "Parcelado 7x",
+                                                                        "taxa": 2.39,
+                                                                        "parcelas": 7,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/798920",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 798920,
+                                                                        "nome": "Parcelado 8x",
+                                                                        "taxa": 2.39,
+                                                                        "parcelas": 8,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257608",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257608,
+                                                        "tipo": "DEB",
+                                                        "nome": "Stone Visa Débito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/2",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 2,
+                                                                    "nome": "Visa",
+                                                                    "chave": "VISA",
+                                                                    "tipo": "CRE,DEB"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771402",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771402,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 0.89,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 1,
+                                                                        "intervaloParcelas": 0
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257609",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257609,
+                                                        "tipo": "CRE",
+                                                        "nome": "Stone Visa Crédito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/2",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 2,
+                                                                    "nome": "Visa",
+                                                                    "chave": "VISA",
+                                                                    "tipo": "CRE,DEB"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771403",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771403,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 1.81,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771404",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771404,
+                                                                        "nome": "Parcelado 2x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 2,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771405",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771405,
+                                                                        "nome": "Parcelado 3x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 3,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771406",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771406,
+                                                                        "nome": "Parcelado 4x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 4,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771407",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771407,
+                                                                        "nome": "Parcelado 5x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 5,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771408",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771408,
+                                                                        "nome": "Parcelado 6x",
+                                                                        "taxa": 2.19,
+                                                                        "parcelas": 6,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257610",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257610,
+                                                        "tipo": "DEB",
+                                                        "nome": "Stone Elo Débito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/3",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 3,
+                                                                    "nome": "Elo",
+                                                                    "chave": "ELO",
+                                                                    "tipo": "CRE,DEB,OUT"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771409",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771409,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 1.77,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 1,
+                                                                        "intervaloParcelas": 0
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257611",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257611,
+                                                        "tipo": "CRE",
+                                                        "nome": "Stone Elo Crédito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/3",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 3,
+                                                                    "nome": "Elo",
+                                                                    "chave": "ELO",
+                                                                    "tipo": "CRE,DEB,OUT"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771410",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771410,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 2.94,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771411",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771411,
+                                                                        "nome": "Parcelado 2x",
+                                                                        "taxa": 3.24,
+                                                                        "parcelas": 2,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771412",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771412,
+                                                                        "nome": "Parcelado 3x",
+                                                                        "taxa": 3.24,
+                                                                        "parcelas": 3,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771413",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771413,
+                                                                        "nome": "Parcelado 4x",
+                                                                        "taxa": 3.24,
+                                                                        "parcelas": 4,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771414",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771414,
+                                                                        "nome": "Parcelado 5x",
+                                                                        "taxa": 3.24,
+                                                                        "parcelas": 5,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771415",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771415,
+                                                                        "nome": "Parcelado 6x",
+                                                                        "taxa": 3.24,
+                                                                        "parcelas": 6,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/257612",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 257612,
+                                                        "tipo": "PIX",
+                                                        "nome": "Stone Pix",
+                                                        "bandeira": null,
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771416",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 771416,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 0.3,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 0,
+                                                                        "intervaloParcelas": 0
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            },
+                                            {
+                                                "data": {
+                                                    "id": "\/app\/v3\/financeiro\/bandeira-tipos\/275443",
+                                                    "type": "BandeiraTipo",
+                                                    "attributes": {
+                                                        "id": 275443,
+                                                        "tipo": "CRE",
+                                                        "nome": "Stone American Express Crédito",
+                                                        "bandeira": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/bandeiras\/4",
+                                                                "type": "Bandeira",
+                                                                "attributes": {
+                                                                    "id": 4,
+                                                                    "nome": "American Express",
+                                                                    "chave": "AMERICANEXPRESS",
+                                                                    "tipo": "CRE"
+                                                                }
+                                                            }
+                                                        },
+                                                        "parcelamentos": [
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/817303",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 817303,
+                                                                        "nome": "À Vista",
+                                                                        "taxa": 2.95,
+                                                                        "parcelas": 1,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/817304",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 817304,
+                                                                        "nome": "Parcelado 2x",
+                                                                        "taxa": 3.08,
+                                                                        "parcelas": 2,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/817305",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 817305,
+                                                                        "nome": "Parcelado 3x",
+                                                                        "taxa": 3.08,
+                                                                        "parcelas": 3,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/817306",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 817306,
+                                                                        "nome": "Parcelado 4x",
+                                                                        "taxa": 3.08,
+                                                                        "parcelas": 4,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/817307",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 817307,
+                                                                        "nome": "Parcelado 5x",
+                                                                        "taxa": 3.08,
+                                                                        "parcelas": 5,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            },
+                                                            {
+                                                                "data": {
+                                                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/817308",
+                                                                    "type": "FormaRecebimentoParcelamento",
+                                                                    "attributes": {
+                                                                        "id": 817308,
+                                                                        "nome": "Parcelado 6x",
+                                                                        "taxa": 3.08,
+                                                                        "parcelas": 6,
+                                                                        "situacao": {
+                                                                            "chave": "ATI",
+                                                                            "descricao": "Ativo"
+                                                                        },
+                                                                        "descricao": null,
+                                                                        "primeiraParcelaVenceEm": 30,
+                                                                        "intervaloParcelas": 30
+                                                                    }
+                                                                }
+                                                            }
+                                                        ],
+                                                        "situacao": {
+                                                            "chave": "ATI",
+                                                            "descricao": "Ativo"
+                                                        },
+                                                        "formaRecebimento": {
+                                                            "id": 157661,
+                                                            "taxaAntecipacao": null,
+                                                            "calculoAntecipacao": "LIQ"
+                                                        },
+                                                        "contaDestino": {
+                                                            "data": {
+                                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                                "type": "Conta",
+                                                                "attributes": {
+                                                                    "id": 587506,
+                                                                    "nome": "Sicoob",
+                                                                    "tipo": "C",
+                                                                    "status": "A",
+                                                                    "sigla": null,
+                                                                    "tipoInterno": null,
+                                                                    "dadosBancarios": {
+                                                                        "agenciaNumero": null,
+                                                                        "agenciaDv": null,
+                                                                        "contaNumero": null,
+                                                                        "contaDv": null
+                                                                    },
+                                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        ],
+                                        "tipo": {
+                                            "chave": "MAQ",
+                                            "descricao": "Máquina"
+                                        },
+                                        "situacao": {
+                                            "chave": "ATI",
+                                            "descricao": "Ativo"
+                                        },
+                                        "incluidoEm": "2025-05-30T13:55:13-03:00",
+                                        "alteradoEm": "2025-05-30T13:55:13-03:00",
+                                        "permiteTroco": null,
+                                        "antecipacaoAutomatica": {
+                                            "chave": "N",
+                                            "descricao": "Não"
+                                        },
+                                        "antecipacaoAutomaticaCreditoAvista": null,
+                                        "prazoRecebimentoDebito": 1,
+                                        "prazoRecebimentoCreditoAvista": null,
+                                        "prazoAntecipacao": null,
+                                        "tipoAntecipacao": null,
+                                        "calculoAntecipacao": "LIQ",
+                                        "taxaAntecipacao": null,
+                                        "integradorNome": "Stone",
+                                        "aceitaPix": {
+                                            "chave": "S",
+                                            "descricao": "Sim"
+                                        },
+                                        "CNPJCredenciadora": null,
+                                        "conta": {
+                                            "data": {
+                                                "id": "\/app\/v3\/financeiro\/contas\/587506",
+                                                "type": "Conta",
+                                                "attributes": {
+                                                    "id": 587506,
+                                                    "nome": "Sicoob",
+                                                    "tipo": "C",
+                                                    "status": "A",
+                                                    "sigla": null,
+                                                    "tipoInterno": null,
+                                                    "dadosBancarios": {
+                                                        "agenciaNumero": null,
+                                                        "agenciaDv": null,
+                                                        "contaNumero": null,
+                                                        "contaDv": null
+                                                    },
+                                                    "incluidoEm": "2023-11-23T21:38:07-03:00"
+                                                }
+                                            }
+                                        },
+                                        "integrador": {
+                                            "data": {
+                                                "id": "\/app\/v3\/financeiro\/integradores\/1",
+                                                "type": "Integrador",
+                                                "attributes": {
+                                                    "id": 1,
+                                                    "nome": "Stone",
+                                                    "chave": "STONE",
+                                                    "antecipacao": "LIQ"
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "vendaBaixaId": 138733758,
+                            "parcelamento": {
+                                "data": {
+                                    "id": "\/app\/v3\/financeiro\/formas-recebimento-parcelamentos\/771402",
+                                    "type": "FormaRecebimentoParcelamento",
+                                    "attributes": {
+                                        "id": 771402,
+                                        "nome": "À Vista",
+                                        "taxa": 0.89,
+                                        "parcelas": 1,
+                                        "situacao": {
+                                            "chave": "ATI",
+                                            "descricao": "Ativo"
+                                        },
+                                        "descricao": null,
+                                        "primeiraParcelaVenceEm": 1,
+                                        "intervaloParcelas": 0
+                                    }
+                                }
+                            },
+                            "incluidoEm": "2025-09-29T08:10:08-03:00",
+                            "tipo": "B"
+                        }
+                    }
+                },
+                "baixaMultipla": null,
+                "adiantamento": null,
+                "vendaBaixa": null
+            }
+        }
+    ]
+}

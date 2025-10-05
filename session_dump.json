@@ -1,0 +1,168 @@
+{
+  "url": "https://app.evoluservices.com/merchant",
+  "cookies": [
+    {
+      "name": "_3ea93",
+      "value": "c996b970b88bf05a",
+      "domain": "app.evoluservices.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SESSION_APP",
+      "value": "9b42b3ba-7b49-44da-8c6a-2722aaf6f9e4",
+      "domain": ".evoluservices.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "oauth2_authentication_csrf",
+      "value": "MTc1OTI1OTIwOHxEdi1CQkFFQ180SUFBUkFCRUFBQVB2LUNBQUVHYzNSeWFXNW5EQVlBQkdOemNtWUdjM1J5YVc1bkRDSUFJREV5TW1abFl6VXpaREUxWVRRMk4ySmlaV1k1WkdNeFpEazJNVGMwTTJVM3xsx45MZHaw09F1qDQgjSuR9LGinAzLEc5U2ZRZQh_spw==",
+      "domain": "login.evoluservices.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_07422",
+      "value": "17d3bb7f7342f5ef",
+      "domain": "signin.evoluservices.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SESSION_OAUTH2",
+      "value": "254a0d03-4b41-44c7-8dba-c0a1b7198cd6",
+      "domain": ".evoluservices.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "oauth2_authentication_session",
+      "value": "MTc1OTI1OTIzM3xEdi1CQkFFQ180SUFBUkFCRUFBQVFmLUNBQUVHYzNSeWFXNW5EQVVBQTNOcFpBWnpkSEpwYm1jTUpnQWtPV0k0T1Rnek1XVXRNVEUwTXkwME9XTTBMVGd4TkdNdE16RmhaVE14TXpFME16aGh8WXe9QV0DyURDLhSt-A8WTpdexMit0HDHRWxhJTLazAg=",
+      "domain": "login.evoluservices.com",
+      "path": "/",
+      "expires": 1759288035.924096,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "oauth2_consent_csrf",
+      "value": "MTc1OTI1OTIzNHxEdi1CQkFFQ180SUFBUkFCRUFBQVB2LUNBQUVHYzNSeWFXNW5EQVlBQkdOemNtWUdjM1J5YVc1bkRDSUFJRFJpT1RZM1l6Z3lOREE1TkRRME56STVNekV6TjJFNE5UWXlORFptTUdGa3wftgBP8lNcvwZx2aGmHlG-UvtR4-gkNEl3tcAjzDGteA==",
+      "domain": "login.evoluservices.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AWSALB",
+      "value": "DHDfvh1yl27in2bvOsD11j9ui5hAAa5hYE2ILHy/yPF3p9IcX5LCmJvNH+x03g64PCw+QkC4tSyv1xDwY0Y+u923MrpRpNJNEjT1qNVITJf4xnhIvLE1x45Pcr+B",
+      "domain": "signin.evoluservices.com",
+      "path": "/",
+      "expires": 1759864036.135048,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALBCORS",
+      "value": "DHDfvh1yl27in2bvOsD11j9ui5hAAa5hYE2ILHy/yPF3p9IcX5LCmJvNH+x03g64PCw+QkC4tSyv1xDwY0Y+u923MrpRpNJNEjT1qNVITJf4xnhIvLE1x45Pcr+B",
+      "domain": "signin.evoluservices.com",
+      "path": "/",
+      "expires": 1759864036.135185,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AWSALB",
+      "value": "uv4HOVnSXMEOQvCzcG0Yd+BAG4kNL3UKmg+CXxsodqVQWWHviN6VV9BxQVeayFroymYH2IdK75OgmreNueKSDwndhOa6B0g+5HM2Xd5oQ5gw/4lJISuFnDG2u50q",
+      "domain": "login.evoluservices.com",
+      "path": "/",
+      "expires": 1759864036.358356,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALBCORS",
+      "value": "uv4HOVnSXMEOQvCzcG0Yd+BAG4kNL3UKmg+CXxsodqVQWWHviN6VV9BxQVeayFroymYH2IdK75OgmreNueKSDwndhOa6B0g+5HM2Xd5oQ5gw/4lJISuFnDG2u50q",
+      "domain": "login.evoluservices.com",
+      "path": "/",
+      "expires": 1759864036.358483,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hjSessionUser_2388160",
+      "value": "eyJpZCI6Ijk2MDk1MTdiLTBiZjUtNTEyNy1hY2FkLTc4NGE1NTc0NTFlMCIsImNyZWF0ZWQiOjE3NTkyNTkyMzgwMTMsImV4aXN0aW5nIjpmYWxzZX0=",
+      "domain": ".evoluservices.com",
+      "path": "/",
+      "expires": 1790795238,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hjSession_2388160",
+      "value": "eyJpZCI6IjU5ZWMyMGYyLTRkZDYtNGFmYi1iZDgwLWYyZWZiYjY3NmJjZSIsImMiOjE3NTkyNTkyMzgwMTQsInMiOjAsInIiOjAsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MH0=",
+      "domain": ".evoluservices.com",
+      "path": "/",
+      "expires": 1759261038,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lastActivityDate",
+      "value": "Tue%20Sep%2030%202025%2016%3A07%3A18%20GMT-0300%20%28Hor%E1rio%20Padr%E3o%20de%20Bras%EDlia%29",
+      "domain": "app.evoluservices.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALB",
+      "value": "1eLmZRQvZFcxtfB8VRR3j4msoN3t4r4HdCvLP2Kgsui7nUMKM6Q7S06QCdq0DxiY0h2PkC1/dQhnh/6zN/l76rt7r5VzE8UVtORlaX1FZOL95KPZM0nFGJM8FESx",
+      "domain": "app.evoluservices.com",
+      "path": "/",
+      "expires": 1759864038.48917,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALBCORS",
+      "value": "1eLmZRQvZFcxtfB8VRR3j4msoN3t4r4HdCvLP2Kgsui7nUMKM6Q7S06QCdq0DxiY0h2PkC1/dQhnh/6zN/l76rt7r5VzE8UVtORlaX1FZOL95KPZM0nFGJM8FESx",
+      "domain": "app.evoluservices.com",
+      "path": "/",
+      "expires": 1759864038.489305,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "localStorage": {},
+  "sessionStorage": {},
+  "timestamp": 1759259244
+}
